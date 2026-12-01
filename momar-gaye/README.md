@@ -62,20 +62,4 @@ Une connexion internet est nécessaire, car Bootstrap et Bootstrap Icons sont ch
 - **Boutons** : `btn-primary`, `btn-success`, `btn-warning`.
 - **Utilitaires** : espacements (`py-5`, `p-4`, `mb-4`), flexbox (`d-flex`, `gap-3`), texte (`fw-bold`, `text-center`).
 
-## Personnalisation
-
-Le fichier `css/style.css` complète Bootstrap pour :
-
-- définir le bleu foncé de la navbar et du footer ;
-- mettre l'image `paysage.jpg` en fond de la bannière ;
-- colorer les cartes en vert, bleu et jaune clair ;
-- fixer la hauteur des photos avec `object-fit: cover` pour qu'elles restent bien cadrées.
-
-## Remarques
-
-- L'image de bannière a été remplacée par une photo de paysage de mon choix (`paysage.jpg`).
-- J'ai été accompagné par Claude (assistant IA d'Anthropic) pour comprendre la structure Bootstrap et organiser le projet.
-
----
-
 *Projet réalisé par Momar Gaye — Master MICDA, année universitaire 2025–2026.*
